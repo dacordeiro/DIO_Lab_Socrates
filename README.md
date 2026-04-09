@@ -1,9 +1,9 @@
 # DIO_Lab_Socrates
-Um amanhado sobre a vida do grande pensador Socrates
+Um apanhado sobre a vida do grande pensador Socrates
 
 Esse é um acaderno de anotações e observações sobre filosofia.
 Mais precisamente, sobre o grande filósofo Sócrates.
-A proveito para pesquisar e compreender melhor a sua origem, os promeiros passos na vida acadêmica, aventuras e desavenças na busca do conhecimento e principalmente, em sua tentativa de fazer outros a sua volta pensar.
+Uma pesquisa para compreender melhor a sua origem, os promeiros passos na vida acadêmica, aventuras e desavenças na busca do conhecimento e principalmente, em sua tentativa de fazer outros a sua volta pensar.
 
 
 ## Curadoria
